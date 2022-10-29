@@ -12,3 +12,12 @@ Raziel Rising was developed by 3 Minute Noodles using Unity Engine.
 - Matthew Reed, u19100133
 
 More information on the team members can be found [here](https://github.com/MattReed-ZA/RazielRising/wiki/Meet-The-Team).
+
+# The Start Line
+Everything has to start somewhere, and our game is no exception to that. Follow [this link](https://github.com/MattReed-ZA/RazielRising/wiki/The-Journey) to see our journey to creating creating the wonderful game you get to play today.
+
+# Getting Started
+To see how to download and play our game, follow [this link here](https://github.com/MattReed-ZA/RazielRising/wiki/Installation-Manual).
+
+# Not Making Progress?
+If you feel stuck at one part of a level and can't seem to find a way to beat it, don't worry, we got your back with this awesome [gameplay guide](https://github.com/MattReed-ZA/RazielRising/wiki/Gameplay-Walkthrough).
