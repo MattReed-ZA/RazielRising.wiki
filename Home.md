@@ -11,7 +11,7 @@ Raziel Rising was developed by 3 Minute Noodles using Unity Engine.
 - Mayur Pillay, u19290498
 - Matthew Reed, u19100133
 
-More information on the team members can be found [here](https://github.com/MattReed-ZA/RazielRising/wiki/Meet-The-Team).
+More information on the team members can be found on the [meet the team](https://github.com/MattReed-ZA/RazielRising/wiki/Meet-The-Team) page.
 
 # The Start Line
 Everything has to start somewhere, and our game is no exception to that. Follow this link here to see [the journey](https://github.com/MattReed-ZA/RazielRising/wiki/The-Journey) to creating the wonderful game you get to play today.
