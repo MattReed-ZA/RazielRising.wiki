@@ -1,4 +1,4 @@
-The development of Raziel Rising was split into 2 stages, namely the Planning Stage and the Game Stage. The planning stage involved the planning out of the game, and the game stage involved the implementation of the game. Overall there were 7 phase throughout the development process.
+The development of Raziel Rising was split into 2 stages, namely the Planning Stage and the Game Stage. The planning stage involved the planning out of the game, and the game stage involved the implementation of the game. Overall there were 7 phases throughout the development process.
 # The Plan
 Proper planning prevents poor performance, and we put a lot of thought into our planning for the creation of Raziel Rising. Below is an outline of how we planned out our game.
 ## Phase 1
