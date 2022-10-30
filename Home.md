@@ -17,7 +17,7 @@ More information on the team members can be found on the [meet the team](https:/
 Everything has to start somewhere, and our game is no exception to that. Follow this link here to see [the journey](https://github.com/MattReed-ZA/RazielRising/wiki/The-Journey) to creating the wonderful game you get to play today.
 
 # Getting Started
-To see how to download and play our game, follow this link here to see our [installation manual](https://github.com/MattReed-ZA/RazielRising/wiki/Installation-Manual).
+To see how to download and play our game, follow this link here to see our [user installation manual](https://github.com/MattReed-ZA/RazielRising/wiki/User-Installation-Manual).
 
 # Not Making Progress?
 If you feel stuck on a challenge and can't seem to find a way to beat it, don't worry, we got your back with this awesome [gameplay walkthrough](https://github.com/MattReed-ZA/RazielRising/wiki/Gameplay-Walkthrough).
