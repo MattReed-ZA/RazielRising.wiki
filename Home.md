@@ -2,10 +2,19 @@ Welcome to the RazielRising wiki!
 <br />
 # Introduction
 Raziel Rising is a 2D platformer game where players traverse through a linear world. Within the game, players will need to overcome obstacles and challenges by mastering the skills they learn throughout each level.
+
+![A4 RR logoGHRS](https://user-images.githubusercontent.com/70261903/198899919-4284b8de-3358-4074-904d-81c3f35a8109.png)
+
 <br />
+
 Raziel Rising was developed by 3 Minute Noodles using Unity Engine.
+
+![3MNLogoRS](https://user-images.githubusercontent.com/70261903/198899948-a5f02eb8-3281-43db-b9b6-1690106fa080.png)
+
 <br />
+
 # The Dream Team
+
 3 Minute Noodles is a small team of 3 people with noodles for brains (That's how we got the name)! The members of this team are:
 - Dharshan Moodley, u19072164
 - Mayur Pillay, u19290498
