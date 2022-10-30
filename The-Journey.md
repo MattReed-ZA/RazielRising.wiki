@@ -20,7 +20,7 @@ In the seventh phase, we saw all of our hard-work come to fruition as we had imp
 # Released and Ready For Play
 After fixing the bugs identified in the seventh phase, our game is now complete and ready for the players to immerse themselves in a whole new world of 2D platforming.
 
-[![Raziel Rising Game Download](https://img.shields.io/badge/Google%20Drive-4285F4.svg?style=for-the-badge&logo=Google-Drive&logoColor=white&label=Download%20and%20play%20the%20game)](https://drive.google.com/drive/folders/1iRRfFztdVLciBgStdc6dN6eTIGSj4NA_?usp=share_link)
+[![Raziel Rising Game Download](https://img.shields.io/badge/Google%20Drive-4285F4.svg?style=for-the-badge&logo=Google-Drive&logoColor=white&label=Download%20and%20play%20the%20game)](https://drive.google.com/file/d/1SgIWHa5lAsbZjcyQrlB5tVvcxK1dl31q/view?usp=share_link)
 
 
 For set up instructions, take a look at the [user installation manual](https://github.com/MattReed-ZA/RazielRising/wiki/User-Installation-Manual) page.
