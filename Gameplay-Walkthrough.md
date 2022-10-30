@@ -1,1 +1,1 @@
-You can watch the full gameplay tutorial video [here](https://www.youtube.com/watch?v=dQw4w9WgXcQ).
+[![RRTut](https://img.shields.io/badge/YouTube%20Gaming-FF0000.svg?style=for-the-badge&logo=YouTube-Gaming&logoColor=white&label=Raziel+Rising+Full+Gameplay+Walkthrough)](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
