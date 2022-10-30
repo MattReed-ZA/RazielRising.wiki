@@ -21,3 +21,6 @@ To see how to download and play our game, follow this link here to see our [user
 
 # Not Making Progress?
 If you feel stuck on a challenge and can't seem to find a way to beat it, don't worry, we got your back with this awesome [gameplay walkthrough](https://github.com/MattReed-ZA/RazielRising/wiki/Gameplay-Walkthrough).
+
+# Making Changes?
+If you feel that you can add a bit more to the game to improve your player experience, or if you just want to practice your own game developing skills with an existing game, you can take a look at our [technical installation manual](https://github.com/MattReed-ZA/RazielRising/wiki/Technical-Installation-Manual) to see how to get started.
